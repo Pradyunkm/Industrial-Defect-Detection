@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+<title id="title">Steel Inspector system architecture</title><desc id="desc">Clean solid-line architecture diagram for the Raspberry Pi 5 steel inspection research prototype.</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#315b8a"/></marker><style>
+.bg{fill:#f4f7fb}.box{fill:#fff;stroke:#315b8a;stroke-width:3}.core{fill:#eaf2ff;stroke:#245a9b;stroke-width:3}.support{fill:#eef7f3;stroke:#28785b;stroke-width:3}.optional{fill:#fff6e8;stroke:#b87924;stroke-width:3}.line{stroke:#315b8a;stroke-width:4;fill:none;marker-end:url(#arrow)}.title{font:700 34px Arial;fill:#14263d}.head{font:700 23px Arial;fill:#14263d}.body{font:18px Arial;fill:#33465e}.small{font:16px Arial;fill:#52657c}
+</style></defs>
+<rect class="bg" width="1400" height="980" rx="24"/><text class="title" x="700" y="58" text-anchor="middle">STEEL INSPECTOR · SYSTEM ARCHITECTURE</text>
+<rect class="box" x="360" y="100" width="680" height="100" rx="18"/><text class="head" x="700" y="140" text-anchor="middle">Inspection inputs</text><text class="body" x="700" y="174" text-anchor="middle">Image upload · Browser snapshot · Pi USB / CSI / RTSP camera</text>
+<path class="line" d="M700 200 V250"/>
+<rect class="core" x="360" y="250" width="680" height="120" rx="18"/><text class="head" x="700" y="294" text-anchor="middle">YOLO detector · NCNN runtime</text><text class="body" x="700" y="330" text-anchor="middle">Raspberry Pi 5 CPU · 320 × 320 inference</text><text class="small" x="700" y="354" text-anchor="middle">Defect class · Bounding box · Confidence</text>
+<path class="line" d="M700 370 V425"/>
+<rect class="box" x="360" y="425" width="680" height="105" rx="18"/><text class="head" x="700" y="467" text-anchor="middle">Inspection and review layer</text><text class="body" x="700" y="500" text-anchor="middle">Annotations · Human review prompts · QC guidance</text>
+<path class="line" d="M700 530 V585"/>
+<rect class="core" x="80" y="585" width="570" height="130" rx="18"/><text class="head" x="365" y="630" text-anchor="middle">Operator dashboard</text><text class="body" x="365" y="668" text-anchor="middle">Inspection · Batch · History · Alerts · Analytics</text><text class="small" x="365" y="694" text-anchor="middle">Multilingual controls · PDF · CSV · Voice</text>
+<rect class="optional" x="750" y="585" width="570" height="130" rx="18"/><text class="head" x="1035" y="630" text-anchor="middle">On-device QC assistant</text><text class="body" x="1035" y="668" text-anchor="middle">Llama 3.2 1B · ExecuTorch · Local knowledge</text><text class="small" x="1035" y="694" text-anchor="middle">Optional online references · Advisory only</text>
+<path class="line" d="M650 650 H740"/><path class="line" d="M1035 585 V530 H1050"/>
+<path class="line" d="M365 715 V770"/>
+<rect class="support" x="80" y="770" width="570" height="125" rx="18"/><text class="head" x="365" y="815" text-anchor="middle">Local records and evidence</text><text class="body" x="365" y="852" text-anchor="middle">SQLite · Annotated images · Inspection reports</text><text class="small" x="365" y="878" text-anchor="middle">Model registry · Version history · Rollback</text>
+<path class="line" d="M1035 715 V770"/>
+<rect class="support" x="750" y="770" width="570" height="125" rx="18"/><text class="head" x="1035" y="815" text-anchor="middle">Controlled learning pipeline</text><text class="body" x="1035" y="852" text-anchor="middle">Collect → Approve → Train → Evaluate</text><text class="small" x="1035" y="878" text-anchor="middle">Promote only when acceptance checks pass</text>
+<text class="small" x="700" y="945" text-anchor="middle">Research prototype · Human verification remains required for quality decisions</text></svg>
